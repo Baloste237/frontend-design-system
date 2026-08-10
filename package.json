@@ -1,0 +1,33 @@
+{
+  "name": "frontend-design-system",
+  "version": "1.0.0",
+  "description": "Design System Frontend - Multi-stack (React, Web Components)",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "generate:tokens": "node packages/cli/src/generator.js packages/design-tokens/src/tokens.json react",
+    "scaffold:component": "node packages/cli/src/scaffold.js",
+    "extract:components": "node packages/cli/src/extract.js",
+    "storybook": "pnpm -F @design-system/storybook run storybook"
+  },
+  "packageManager": "pnpm@11.21.0",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.21.0",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "turbo": "^2.10.9",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.0"
+  }
+}

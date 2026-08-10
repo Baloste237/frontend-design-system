@@ -1,0 +1,25 @@
+.text {
+  font-family: inherit;
+  margin: 0;
+}
+
+.body {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #424242;
+}
+
+.bodySmall {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #616161;
+}
+
+.caption {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #757575;
+}

@@ -1,0 +1,88 @@
+.wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  user-select: none;
+  background-color: #EEEEEE;
+  color: #616161;
+  font-weight: 600;
+  font-family: inherit;
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+/* Sizes */
+.sm {
+  width: 32px;
+  height: 32px;
+  font-size: 14px;
+}
+
+.md {
+  width: 48px;
+  height: 48px;
+  font-size: 18px;
+}
+
+.lg {
+  width: 64px;
+  height: 64px;
+  font-size: 24px;
+}
+
+/* Status indicator */
+.statusBadge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  box-sizing: border-box;
+}
+
+.sm .statusBadge {
+  width: 10px;
+  height: 10px;
+}
+
+.md .statusBadge {
+  width: 14px;
+  height: 14px;
+}
+
+.lg .statusBadge {
+  width: 18px;
+  height: 18px;
+}
+
+.online {
+  background-color: #28A745;
+}
+
+.offline {
+  background-color: #9E9E9E;
+}
+
+.busy {
+  background-color: #DC3545;
+}
+
+.away {
+  background-color: #FFC107;
+}

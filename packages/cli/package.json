@@ -1,0 +1,17 @@
+{
+  "name": "@design-system/cli",
+  "version": "1.0.0",
+  "description": "CLI Generator & Extractor for Design System Tokens and Components",
+  "private": false,
+  "type": "commonjs",
+  "bin": {
+    "generate-tokens": "./src/generator.js",
+    "scaffold-component": "./src/scaffold.js",
+    "extract-components": "./src/extract.js"
+  },
+  "scripts": {
+    "generate": "node src/generator.js ../design-tokens/src/tokens.json react",
+    "scaffold": "node src/scaffold.js",
+    "extract": "node src/extract.js"
+  }
+}
