@@ -2,32 +2,43 @@ name: Test & Build
 
 on:
   push:
-    branches: [main, develop]
+    branches: [main, master, develop]
   pull_request:
-    branches: [main, develop]
+    branches: [main, master, develop]
 
 jobs:
   test-and-build:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
     steps:
       - uses: actions/checkout@v4
 
+      # La version de pnpm est lue dans le champ "packageManager" du package.json
       - name: Install pnpm
-        uses: pnpm/action-setup@v3
-        with:
-          version: 8
+        uses: pnpm/action-setup@v4
 
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
-          cache: 'pnpm'
+          node-version: ${{ matrix.node-version }}
+          cache: pnpm
 
       - name: Install dependencies
-        run: pnpm install
+        run: pnpm install --frozen-lockfile
+
+      - name: Check package scope
+        run: pnpm check:scope
+
+      - name: Lint
+        run: pnpm lint
 
       - name: Generate tokens
         run: pnpm generate:tokens
 
       - name: Build
         run: pnpm build
+
+      - name: Test
+        run: pnpm test
