@@ -388,7 +388,7 @@ console.log('✅ Tokens generated successfully');
 
 ```json
 {
-  "name": "@design-system/cli",
+  "name": "@loicst237/cli",
   "version": "1.0.0",
   "scripts": {
     "generate": "node src/generator.js ../design-tokens/src/tokens.json",
@@ -445,7 +445,7 @@ export default {
 **Button.tsx** (packages/components-react/src/Button.tsx)
 ```typescript
 import React from 'react';
-import { tokens } from '@design-system/tokens';
+import { tokens } from '@loicst237/tokens';
 import styles from './Button.module.css';
 
 interface ButtonProps {
@@ -551,7 +551,7 @@ export const Disabled: StoryObj<typeof Button> = {
 
 ```typescript
 // packages/components-web/src/Button.ts
-import { tokens } from '@design-system/tokens';
+import { tokens } from '@loicst237/tokens';
 
 export class DSButton extends HTMLElement {
   constructor() {
@@ -666,7 +666,7 @@ packages:
     "build": "turbo run build",
     "test": "turbo run test",
     "lint": "turbo run lint",
-    "generate": "pnpm -F @design-system/cli run generate"
+    "generate": "pnpm -F @loicst237/cli run generate"
   }
 }
 ```
@@ -837,7 +837,7 @@ Semaine 4 (40h)  : Finition + Tests
 
 1. **Réutilise le prompt tokens/composants :**
 ```
-"Utilise les tokens de @design-system/tokens
+"Utilise les tokens de @loicst237/tokens
 et génère ces 3 composants React:
 - Button
 - Input  

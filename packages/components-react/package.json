@@ -1,6 +1,6 @@
 {
-  "name": "@design-system/react",
-  "version": "1.0.0",
+  "name": "@loicst237/react",
+  "version": "0.1.0",
   "description": "React component library powered by design tokens",
   "private": false,
   "type": "module",
@@ -15,7 +15,7 @@
     "dev": "tsc --watch"
   },
   "dependencies": {
-    "@design-system/tokens": "workspace:*"
+    "@loicst237/tokens": "workspace:*"
   },
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0",

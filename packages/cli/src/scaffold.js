@@ -165,7 +165,7 @@ if (!customElements.get('ds-${kebabName}')) {
   const storyPath = path.join(storyDir, `${name}.stories.tsx`);
 
   const storyContent = `import type { Meta, StoryObj } from '@storybook/react';
-import { ${name} } from '@design-system/react';
+import { ${name} } from '@loicst237/react';
 
 const meta: Meta<typeof ${name}> = {
   title: 'Components/${name}',

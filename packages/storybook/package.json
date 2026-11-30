@@ -1,6 +1,6 @@
 {
-  "name": "@design-system/storybook",
-  "version": "1.0.0",
+  "name": "@loicst237/storybook",
+  "version": "0.1.0",
   "description": "Storybook documentation for Frontend Design System",
   "private": true,
   "type": "module",
@@ -9,8 +9,8 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
-    "@design-system/react": "workspace:*",
-    "@design-system/tokens": "workspace:*"
+    "@loicst237/react": "workspace:*",
+    "@loicst237/tokens": "workspace:*"
   },
   "devDependencies": {
     "@storybook/addon-essentials": "^8.0.0",

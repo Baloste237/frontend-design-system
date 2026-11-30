@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
-import { Avatar } from '@design-system/react';
+import { Avatar } from '@loicst237/react';
 
 const meta: Meta<typeof Avatar> = {
   title: 'Components/Avatar',

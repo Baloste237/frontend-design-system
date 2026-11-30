@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
-import { Card, Button } from '@design-system/react';
+import { Card, Button } from '@loicst237/react';
 
 const meta: Meta<typeof Card> = {
   title: 'Components/Card',

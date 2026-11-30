@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
-import { Spinner } from '@design-system/react';
+import { Spinner } from '@loicst237/react';
 
 const meta: Meta<typeof Spinner> = {
   title: 'Components/Spinner',

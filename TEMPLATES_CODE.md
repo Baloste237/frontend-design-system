@@ -37,8 +37,8 @@ pnpm add -D typescript @types/node
     "build": "turbo run build",
     "test": "turbo run test",
     "lint": "turbo run lint",
-    "generate:tokens": "pnpm -F @design-system/cli run generate",
-    "storybook": "pnpm -F @design-system/storybook run storybook"
+    "generate:tokens": "pnpm -F @loicst237/cli run generate",
+    "storybook": "pnpm -F @loicst237/storybook run storybook"
   },
   "devDependencies": {
     "turbo": "^1.10.0",
@@ -184,11 +184,11 @@ Multi-stack design system avec tokens partagés, composants React/Vue/Angular, e
 
 ## 📦 Packages
 
-- **@design-system/tokens** - Design tokens partagés (JSON)
-- **@design-system/react** - Composants React + TypeScript
-- **@design-system/web** - Web Components
-- **@design-system/cli** - Générateur de code
-- **@design-system/storybook** - Documentation
+- **@loicst237/tokens** - Design tokens partagés (JSON)
+- **@loicst237/react** - Composants React + TypeScript
+- **@loicst237/web** - Web Components
+- **@loicst237/cli** - Générateur de code
+- **@loicst237/storybook** - Documentation
 
 ## 🚀 Quick Start
 
@@ -218,7 +218,7 @@ Voir [PLAN_DESIGN_SYSTEMS.md](./PLAN_DESIGN_SYSTEMS.md)
 
 ```json
 {
-  "name": "@design-system/tokens",
+  "name": "@loicst237/tokens",
   "version": "1.0.0",
   "description": "Design tokens",
   "private": false,
@@ -576,7 +576,7 @@ console.log('\n✅ All tokens generated successfully!\n');
 
 ```json
 {
-  "name": "@design-system/react",
+  "name": "@loicst237/react",
   "version": "1.0.0",
   "description": "React design system components",
   "main": "dist/index.js",
@@ -587,7 +587,7 @@ console.log('\n✅ All tokens generated successfully!\n');
     "watch": "tsc --watch"
   },
   "dependencies": {
-    "@design-system/tokens": "workspace:*"
+    "@loicst237/tokens": "workspace:*"
   },
   "devDependencies": {
     "react": "^18.2.0",
@@ -604,7 +604,7 @@ console.log('\n✅ All tokens generated successfully!\n');
 
 ```typescript
 import React from 'react';
-import { tokens } from '@design-system/tokens';
+import { tokens } from '@loicst237/tokens';
 import styles from './Button.module.css';
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
@@ -813,7 +813,7 @@ git push -u origin main
 pnpm generate:tokens
 
 # First component
-pnpm -F @design-system/react run build
+pnpm -F @loicst237/react run build
 
 # Commit
 git commit -am "feat: tokens generator + CLI"
@@ -870,7 +870,7 @@ git push
 
 Quand tu dis à Claude:
 
-**"Génère les 3 composants suivants en React + Storybook + CSS Modules, utilise les tokens de @design-system/tokens"**
+**"Génère les 3 composants suivants en React + Storybook + CSS Modules, utilise les tokens de @loicst237/tokens"**
 
 ```
 - Input: type text, password, email

@@ -581,12 +581,12 @@ Tu es expert React. Crée une page de produit e-commerce avec:
 - Header avec titre
 - Image produit
 - Description
-- Rating (utilise composant @design-system/react)
+- Rating (utilise composant @loicst237/react)
 - Prix avec badge promotion
-- Boutons d'action (utilise Button @design-system/react)
+- Boutons d'action (utilise Button @loicst237/react)
 
 ⭐ IMPORTANT:
-- Utilise UNIQUEMENT les composants de @design-system/react
+- Utilise UNIQUEMENT les composants de @loicst237/react
 - Si un composant n'existe pas → laisse un TODO comment
 - Réponds au format:
   1. Component code
@@ -659,7 +659,7 @@ Merged → v1.2.0 published npm
 ### Step 6: All projects get update
 
 ```
-npm install @design-system/react@1.2.0
+npm install @loicst237/react@1.2.0
 ↓
 ProductImageCarousel now available everywhere!
 ↓
@@ -694,7 +694,7 @@ Tu es expert ${framework}. Réécris ce composant React en ${framework}:
 
 [REACT_CODE_HERE]
 
-Utilise les mêmes tokens: @design-system/tokens
+Utilise les mêmes tokens: @loicst237/tokens
 Format prêt à copier dans packages/components-${framework}/src/`;
 
     const response = await claudeAPI.call({
@@ -759,7 +759,7 @@ PROJECT (React + Claude Code)
    └─ Auto-publish npm
        ↓
    ALL PROJECTS GET UPDATE
-   └─ npm install @design-system/react@NEW
+   └─ npm install @loicst237/react@NEW
 ```
 
 ---
@@ -822,7 +822,7 @@ GitHub Actions:
 **Day 1 - 10:10**
 ```bash
 # E-commerce project auto-updated
-# npm install @design-system/react@1.2.0
+# npm install @loicst237/react@1.2.0
 # ✅ ProductCard available
 
 # Other projects also get it

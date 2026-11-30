@@ -15,7 +15,7 @@
     "generate:tokens": "node packages/cli/src/generator.js packages/design-tokens/src/tokens.json react",
     "scaffold:component": "node packages/cli/src/scaffold.js",
     "extract:components": "node packages/cli/src/extract.js",
-    "storybook": "pnpm -F @design-system/storybook run storybook"
+    "storybook": "pnpm -F @loicst237/storybook run storybook"
   },
   "packageManager": "pnpm@11.21.0",
   "devEngines": {

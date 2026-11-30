@@ -4,11 +4,11 @@ Design System Frontend multi-stack avec Design Tokens partagés, composants Reac
 
 ## 📦 Structure du Monorepo
 
-- **`packages/design-tokens`** (`@design-system/tokens`) - Source canonique des tokens de design en JSON.
-- **`packages/cli`** (`@design-system/cli`) - Outil CLI de génération automatique de code à partir des tokens.
-- **`packages/components-react`** (`@design-system/react`) - 10 composants React (Button, Input, Card, Badge, Alert, Heading, Text, Divider, Spinner, Tooltip).
-- **`packages/components-web`** (`@design-system/web`) - 5 Web Components HTML (ds-button, ds-card, ds-badge, ds-input, ds-alert).
-- **`packages/storybook`** (`@design-system/storybook`) - Environnement Storybook interactif.
+- **`packages/design-tokens`** (`@loicst237/tokens`) - Source canonique des tokens de design en JSON.
+- **`packages/cli`** (`@loicst237/cli`) - Outil CLI de génération automatique de code à partir des tokens.
+- **`packages/components-react`** (`@loicst237/react`) - 10 composants React (Button, Input, Card, Badge, Alert, Heading, Text, Divider, Spinner, Tooltip).
+- **`packages/components-web`** (`@loicst237/web`) - 5 Web Components HTML (ds-button, ds-card, ds-badge, ds-input, ds-alert).
+- **`packages/storybook`** (`@loicst237/storybook`) - Environnement Storybook interactif.
 
 ## 🚀 Prise en main
 

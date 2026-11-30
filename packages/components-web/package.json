@@ -1,6 +1,6 @@
 {
-  "name": "@design-system/web",
-  "version": "1.0.0",
+  "name": "@loicst237/web",
+  "version": "0.1.0",
   "description": "Native Web Components powered by design tokens",
   "private": false,
   "type": "module",

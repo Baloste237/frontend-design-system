@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
-import { Alert } from '@design-system/react';
+import { Alert } from '@loicst237/react';
 
 const meta: Meta<typeof Alert> = {
   title: 'Components/Alert',

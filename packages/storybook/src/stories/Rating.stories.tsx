@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
-import { Rating } from '@design-system/react';
+import { Rating } from '@loicst237/react';
 
 const meta: Meta<typeof Rating> = {
   title: 'Components/Rating',

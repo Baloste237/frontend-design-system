@@ -1,6 +1,6 @@
 {
-  "name": "@design-system/cli",
-  "version": "1.0.0",
+  "name": "@loicst237/cli",
+  "version": "0.1.0",
   "description": "CLI Generator & Extractor for Design System Tokens and Components",
   "private": false,
   "type": "commonjs",

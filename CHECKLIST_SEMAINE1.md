@@ -64,7 +64,7 @@ git push -u origin main
 - [ ] Créer `package.json` avec:
   ```json
   {
-    "name": "@design-system/tokens",
+    "name": "@loicst237/tokens",
     "main": "dist/index.js",
     "types": "dist/index.d.ts"
   }
@@ -89,7 +89,7 @@ git push -u origin main
   - [ ] Components.card
 
 - [ ] Créer `src/index.ts` (export tokens)
-- [ ] Test: `pnpm -F @design-system/tokens run build`
+- [ ] Test: `pnpm -F @loicst237/tokens run build`
 
 **✅ 12h : Tokens structure complete**
 
@@ -98,7 +98,7 @@ git push -u origin main
 **`packages/cli/`**
 - [ ] `pnpm init` dans folder
 - [ ] Créer `package.json`
-- [ ] `pnpm add @design-system/tokens`
+- [ ] `pnpm add @loicst237/tokens`
 - [ ] Créer `src/generator.js` (copy full from TEMPLATES_CODE.md)
 
 **Implémenter generators:**
@@ -128,7 +128,7 @@ node src/generator.js ../design-tokens/src/tokens.json react
 ```json
 {
   "scripts": {
-    "generate:tokens": "pnpm -F @design-system/cli run generate",
+    "generate:tokens": "pnpm -F @loicst237/cli run generate",
     "build": "turbo run build",
     "test": "turbo run test"
   }
@@ -191,7 +191,7 @@ pnpm storybook
 - [ ] `pnpm add -D typescript @types/react`
 - [ ] Créer `tsconfig.json`
 - [ ] Créer `src/` folder
-- [ ] `pnpm -F @design-system/react add @design-system/tokens`
+- [ ] `pnpm -F @loicst237/react add @loicst237/tokens`
 
 **✅ 12h : React package ready**
 
@@ -237,7 +237,7 @@ Utiliser même pattern que Button, créer:
 
 **Build test:**
 ```bash
-pnpm -F @design-system/react run build
+pnpm -F @loicst237/react run build
 ```
 
 **✅ 17h : 5 components + Storybook stories**
@@ -292,7 +292,7 @@ Même pattern, créer 5 composants supplémentaires:
   - [ ] Portal rendering
 
 **Vérifier :**
-- [ ] `pnpm -F @design-system/react run build` ✅
+- [ ] `pnpm -F @loicst237/react run build` ✅
 - [ ] Storybook affiche tous les 10 composants
 
 **✅ 12h : 10 React components complete**
@@ -301,7 +301,7 @@ Même pattern, créer 5 composants supplémentaires:
 
 **`packages/components-web/`**
 - [ ] Créer package.json
-- [ ] `pnpm add @design-system/tokens`
+- [ ] `pnpm add @loicst237/tokens`
 
 **Créer Web Components pour :**
 - [ ] Button.ts (ds-button)
@@ -496,7 +496,7 @@ git push
 **Components**
 - [ ] 10 React components
 - [ ] 5 Web Components
-- [ ] All components on npm (@design-system/react)
+- [ ] All components on npm (@loicst237/react)
 
 **Documentation**
 - [ ] Storybook 15+ stories
@@ -545,7 +545,7 @@ Backend:  github.com/[USERNAME]/backend-design-library
 
 **Installation utilisateur :**
 ```bash
-npm install @design-system/tokens @design-system/react
+npm install @loicst237/tokens @loicst237/react
 ```
 
 ---

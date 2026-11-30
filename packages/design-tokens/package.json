@@ -1,6 +1,6 @@
 {
-  "name": "@design-system/tokens",
-  "version": "1.0.0",
+  "name": "@loicst237/tokens",
+  "version": "0.1.0",
   "description": "Canonical design tokens for Frontend Design System",
   "private": false,
   "type": "module",

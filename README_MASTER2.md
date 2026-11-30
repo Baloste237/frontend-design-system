@@ -160,12 +160,12 @@ Quand vous demandez à **Antigravity** ou à **Claude Code** de concevoir une pa
 Tu es un développeur expert React & Design System. 
 Crée la page UI pour [DESCRIPTION DE LA PAGE] en respectant les consignes suivantes :
 
-1. Utilise prioritairement les composants de `@design-system/react` (Button, Input, Card, Badge, Alert, Heading, Text, Divider, Spinner, Tooltip).
-2. Utilise les tokens de `@design-system/tokens` (ne hardcode pas de couleurs hex ou d'espacements arbitraires).
+1. Utilise prioritairement les composants de `@loicst237/react` (Button, Input, Card, Badge, Alert, Heading, Text, Divider, Spinner, Tooltip).
+2. Utilise les tokens de `@loicst237/tokens` (ne hardcode pas de couleurs hex ou d'espacements arbitraires).
 3. ⭐ S'IL MANQUE UN COMPOSANT OU UN ÉLÉMENT VISUEL :
    - Crée le composant manquant dans la page avec du code propre.
    - Exécute la commande de scaffolding : `pnpm scaffold:component <NomDuComposant>`
-   - Ajoute les fichiers générés dans `@design-system/react` et `@design-system/web`.
+   - Ajoute les fichiers générés dans `@loicst237/react` et `@loicst237/web`.
 4. Fournis un bilan récapitulatif des composants réutilisés et des nouveaux composants ajoutés au Design System.
 ```
 
