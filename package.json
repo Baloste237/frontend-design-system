@@ -16,7 +16,10 @@
     "scaffold:component": "node packages/cli/src/scaffold.js",
     "extract:components": "node packages/cli/src/extract.js",
     "storybook": "pnpm -F @loicst237/storybook run storybook",
-    "check:scope": "node scripts/check-scope.mjs"
+    "check:scope": "node scripts/check-scope.mjs",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "release": "pnpm build && changeset publish"
   },
   "packageManager": "pnpm@11.21.0",
   "devEngines": {
@@ -27,6 +30,7 @@
     }
   },
   "devDependencies": {
+    "@changesets/cli": "^3.1.0",
     "@eslint/js": "^9.39.5",
     "@types/node": "^20.11.0",
     "eslint": "^9.39.5",
