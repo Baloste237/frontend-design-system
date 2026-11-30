@@ -39,5 +39,8 @@ jobs:
       - name: Build
         run: pnpm build
 
+      - name: Check published content
+        run: pnpm check:pack
+
       - name: Test
         run: pnpm test

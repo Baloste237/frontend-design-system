@@ -19,7 +19,8 @@
     "check:scope": "node scripts/check-scope.mjs",
     "changeset": "changeset",
     "version": "changeset version",
-    "release": "pnpm build && changeset publish"
+    "release": "pnpm build && changeset publish",
+    "check:pack": "node scripts/check-pack.mjs"
   },
   "packageManager": "pnpm@11.21.0",
   "devEngines": {

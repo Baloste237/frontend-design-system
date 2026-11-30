@@ -13,5 +13,17 @@
     "generate": "node src/generator.js ../design-tokens/src/tokens.json react",
     "scaffold": "node src/scaffold.js",
     "extract": "node src/extract.js"
-  }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Baloste237/frontend-design-system.git",
+    "directory": "packages/cli"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src"
+  ]
 }

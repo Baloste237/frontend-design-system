@@ -25,3 +25,13 @@ pnpm build
 # Lancer Storybook
 pnpm storybook
 ```
+
+## Publication et compatibilité
+
+- Paquets publiés sur npmjs.com sous le scope `@loicst237`, versionnés indépendamment avec [Changesets](https://github.com/changesets/changesets) (`pnpm changeset`).
+- Compatibilité : React 18 et 19 (dépendance parente) ; Node 20 ou plus pour utiliser les paquets, Node 22.13 ou plus pour développer ce dépôt (exigence de pnpm 11).
+- Contenu publié contrôlé par `pnpm check:pack` (aucun secret, fichier d'environnement ou test).
+
+## Licence
+
+[MIT](./LICENSE)
